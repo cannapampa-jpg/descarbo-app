@@ -1,0 +1,4 @@
+/* Tailwind compilado en el build (reemplaza al script cdn.tailwindcss.com, que no es para producción) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

@@ -342,6 +342,23 @@ export default function DecarbApp() {
               Modelo basado en bibliografía científica (cinética de primer orden, ecuación de Arrhenius y factores másicos). Los resultados son orientativos y dependen de los datos ingresados. No reemplazan el control analítico ni el criterio profesional. El uso de derivados de cannabis debe ajustarse a la normativa vigente.
             </p>
           </div>
+          <div style={{ borderColor: C.line, color: C.inkSoft }} className="border-t pt-3 text-center text-xs leading-relaxed">
+            Herramienta gratuita desarrollada por{" "}
+            <a href="https://matiasbucat.com.ar/" target="_blank" rel="noopener" style={{ color: C.greenMid }} className="font-semibold">Ing. Agr. Matías Bucat</a>
+            {" · "}
+            <a href="https://matiasbucat.com.ar/herramientas.html" target="_blank" rel="noopener" style={{ color: C.greenMid }} className="font-semibold">Más herramientas</a>
+            <div className="mt-2">
+              <a href="https://formulador.matiasbucat.com.ar/" target="_blank" rel="noopener" style={{ color: C.green, borderColor: C.greenMid }}
+                className="inline-block rounded-lg border px-3 py-2 font-semibold">
+                Siguiente paso: calcular la formulación del aceite →
+              </a>
+            </div>
+            <div className="mt-2">
+              <a href="https://matiasbucat.com.ar/clubes.html" target="_blank" rel="noopener" style={{ color: C.greenMid }} className="font-semibold">
+                ¿Tenés un club de cultivo o una asociación civil? Responsable Técnico REPROCANN →
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
