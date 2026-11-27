@@ -32,9 +32,9 @@ const C = {
 const R = 8.314;
 
 // ============================================================
-//  >>> CINETICA — EDITAR ACA CUANDO LLEGUEN LOS DATOS FINALES <<<
-//  Valores actuales: derivados de Wang et al. 2016 (provisorios,
-//  pendientes de calibracion final flor/extracto).
+//  >>> CINETICA <<<
+//  Valores definitivos (confirmados por M. Bucat, 27-nov-2026),
+//  derivados de Wang et al. 2016.
 //  Ea en J/mol ; A (factor de frecuencia) en 1/s.
 //  factor = correccion de masa por perdida de CO2.
 // ============================================================
